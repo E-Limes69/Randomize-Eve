@@ -41,8 +41,7 @@ files come with this app. See the preview folder for screenshots.
   - Your own Parasite Eve (USA) Disc 1 and Disc 2 as .bin + .cue
     files: raw MODE2/2352 dumps such as Redump-style rips
     (SLUS-00662 and SLUS-00668). Other regions, or discs that were
-    already patch![Uploading 05-full-window.png…]()
-ed, are refused.
+    already patched, are refused.
   - About 1.2 GB of free space for each randomized game.
   - A PlayStation emulator, such as DuckStation.
   Nothing needs installing: a small Java runtime is included and is
