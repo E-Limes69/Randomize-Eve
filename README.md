@@ -267,3 +267,10 @@ THE MUSIC LOOP
 Parasite Eve is the property of its respective owners. Randomize Eve
 is a free fan-made tool that changes your own legally owned copy.
 Vibecoded By E.Limes.
+
+
+<img width="1280" height="900" alt="01-main-window" src="https://github.com/user-attachments/assets/3d6f5871-b898-4b84-bf7e-449f5bc373f6" />
+<img width="756" height="528" alt="02-item-options" src="https://github.com/user-attachments/assets/9b9f27b0-8854-4aba-a54d-95b8a0135c88" />
+<img width="756" height="172" alt="03-aya-outfits" src="https://github.com/user-attachments/assets/bbfca5a0-7680-4785-a40c-861e70440025" />
+<img width="756" height="334" alt="04-seed-and-build" src="https://github.com/user-attachments/assets/dd268654-b88f-4ee9-ac21-18b14e1ed0a2" />
+<img width="1280" height="1500" alt="05-full-window" src="https://github.com/user-attachments/assets/e061f857-c724-439f-ab4d-a782a4c87d3a" />
