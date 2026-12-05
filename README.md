@@ -4,7 +4,7 @@ Item Shuffle Randomizer For Parasite Eve (PS1) Via Emulator
 =================================================================
  RANDOMIZE EVE - EXCEL'S ITEM SHUFFLE RANDOMIZER
  v1.1 LAUNCH EDITION
- An item randomizer for Parasite Eve (PlayStation, USA)
+- An item randomizer for Parasite Eve (PlayStation, USA)
  Vibecoded By E.Limes
 =================================================================
 
