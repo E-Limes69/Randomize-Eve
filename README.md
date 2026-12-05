@@ -1,5 +1,5 @@
 [README.txt](https://github.com/user-attachments/files/35881492/README.txt)
-# Randomize-Eve
+# RANDOMIZE EVE
 Item Shuffle Randomizer For Parasite Eve (PS1) Via Emulator 
 =================================================================
  RANDOMIZE EVE - EXCEL'S ITEM SHUFFLE RANDOMIZER
